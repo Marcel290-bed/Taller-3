@@ -1,0 +1,100 @@
+body{
+    font-family: unset;
+    padding: 20px;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+}
+
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    max-width: 1000px;
+    gap: 20px;
+}
+
+.tabla{
+    background: beige;
+    border-radius: 9px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    display: flex;
+    min-height: 410px;
+    flex-direction: column;
+}
+
+.imagen1{
+    height: 350px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.imagen2{
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+
+}
+
+.imagen3{
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+
+}
+
+.contenido{
+    padding: 15px;
+    flex-grow: 1;
+}
+
+.h3{
+    margin: 0;
+    font-size: 17px;
+    color: darkgrey;
+}
+
+.p{
+    font-size: 15px;
+    color: darkgray;
+    margin: 10px;
+}
+
+.p2{
+    font-size: 15px;
+    color: darkgrey;
+    margin: 10px;
+
+}
+
+.boton{
+    margin: 10px 15px 15px;
+    padding: 10px;
+    border: none;
+    background-color: darkgrey;
+    color: aliceblue;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.boton2{
+    margin: 10px 15px 15px;
+    padding: 10px;
+    border: none;
+    background-color: #777;
+    color: white;
+    font-family: 15px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.botonColor{
+    background-color: gray;
+}
+
+.largo {
+    grid-column: span 2;
+}
